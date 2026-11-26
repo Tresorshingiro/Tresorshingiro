@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 0 560 220" role="img" aria-label="Malaria Diagnosis CNN">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#111A2B"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F0883E" stop-opacity="0"/><stop offset="0.5" stop-color="#F0883E" stop-opacity="0.9"/><stop offset="1" stop-color="#F0883E" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#F0883E" stop-opacity="0.22"/><stop offset="1" stop-color="#F0883E" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="560" height="220" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="560" height="220" fill="url(#bg)"/>
+  <circle cx="520" cy="230" r="190" fill="url(#glow)"/>
+  <rect width="4" height="220" fill="#F0883E" opacity="0.9"/>
+</g>
+<rect x="0.5" y="0.5" width="559" height="219" rx="16" fill="none" stroke="#30363D"/>
+<rect x="0.5" y="0.5" width="559" height="219" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<text x="28" y="42" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2" font-weight="700" fill="#F0883E">COMPUTER VISION</text>
+<text x="28" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#F0F6FC">Malaria Diagnosis CNN</text>
+
+<text x="28" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9DA7B3">Automated malaria detection from microscopic blood-smear cell</text><text x="28" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9DA7B3">images using convolutional neural networks and transfer</text><text x="28" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#9DA7B3">learning.</text>
+<rect x="28" y="170" width="98" height="26" rx="13" fill="#F0883E" fill-opacity="0.12" stroke="#F0883E" stroke-opacity="0.35"/><text x="77" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#E6EDF3">TensorFlow</text><rect x="134.0" y="170" width="45" height="26" rx="13" fill="#F0883E" fill-opacity="0.12" stroke="#F0883E" stroke-opacity="0.35"/><text x="156" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#E6EDF3">CNN</text><rect x="186.8" y="170" width="151" height="26" rx="13" fill="#F0883E" fill-opacity="0.12" stroke="#F0883E" stroke-opacity="0.35"/><text x="262" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#E6EDF3">Transfer learning</text>
+</svg>
